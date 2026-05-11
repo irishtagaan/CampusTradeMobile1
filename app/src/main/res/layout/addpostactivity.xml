@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Post New Item"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 🖼️ Image Preview -->
+        <ImageView
+            android:id="@+id/imgItemPreview"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/rounded_edittext_orange"
+            android:contentDescription="Item Image"
+            android:layout_marginBottom="12dp" />
+
+        <!-- 📸 Attach Image Button -->
+        <Button
+            android:id="@+id/btnAttachImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Attach Image"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#42A5F5"
+            android:padding="10dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 🧠 AI Category Detection Result -->
+        <LinearLayout
+            android:id="@+id/aiCategoryContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#E3F2FD"
+            android:padding="10dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvAiCategoryLabel"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="🧠 AI detected: "
+                android:textSize="13sp"
+                android:textColor="#1565C0"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/progressAiCategory"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- 📂 Category Spinner -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="8dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etItemName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Item Name"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etItemPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price"
+            android:inputType="numberDecimal"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 💰 AI Price Suggestion -->
+        <LinearLayout
+            android:id="@+id/aiPriceContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E8F5E9"
+            android:padding="10dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvPriceSuggestion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💰 AI Price Suggestion"
+                android:textSize="13sp"
+                android:textColor="#2E7D32"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPriceInsight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="12sp"
+                android:textColor="#388E3C"
+                android:layout_marginTop="4dp" />
+
+            <ProgressBar
+                android:id="@+id/progressAiPrice"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:visibility="gone"
+                android:layout_gravity="center" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etItemDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:minLines="3"
+            android:gravity="top"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 🧡 Post Item Button -->
+        <Button
+            android:id="@+id/btnPostItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Post Item"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#42A5F5"
+            android:padding="12dp" />
+    </LinearLayout>
+</ScrollView>

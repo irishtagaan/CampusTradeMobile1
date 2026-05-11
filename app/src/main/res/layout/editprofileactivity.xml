@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 🔙 Back Arrow and Title -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/backicon"
+                android:contentDescription="Back"
+                android:padding="1dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="90dp"
+                android:text="Edit Profile"
+                android:textColor="#212121"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 👤 Full Name -->
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginTop="24dp"/>
+
+        <!-- ✉️ Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email (must end with @bisu.edu.ph)"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- 🏠 Address -->
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Address"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- 🏫 School ID -->
+        <EditText
+            android:id="@+id/etSchoolId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="School ID"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- 📚 Section -->
+        <EditText
+            android:id="@+id/etSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Section"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- 🎓 Year Level -->
+        <EditText
+            android:id="@+id/etYearLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Year Level"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- 💾 Save Button -->
+        <Button
+            android:id="@+id/btnSaveChanges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Changes"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#42A5F5"
+            android:padding="12dp"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#FFF8E1">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvForgotTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Forgot Password?"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:layout_marginBottom="90dp" />
+
+    <!-- Instruction -->
+    <TextView
+        android:id="@+id/tvForgotInstructions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter your BISU email address to receive a reset link."
+        android:textColor="#555555"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Email Field -->
+    <EditText
+        android:id="@+id/etEmailForgot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your BISU Email"
+        android:inputType="textEmailAddress"
+        android:background="@drawable/rounded_edittext_orange"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Reset Password Button -->
+    <Button
+        android:id="@+id/btnResetPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send Reset Link"
+        android:backgroundTint="#00897B"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Back to Login -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Login"
+        android:backgroundTint="#4DB6AC"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+</LinearLayout>

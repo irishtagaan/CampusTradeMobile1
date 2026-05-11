@@ -1,0 +1,23 @@
+package com.example.campustrade;
+
+import android.content.Context;
+import com.cloudinary.Cloudinary;
+import com.cloudinary.utils.ObjectUtils;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class CloudinaryManager {
+    private static Cloudinary cloudinary;
+
+    public static Cloudinary getInstance(Context context) {
+        if (cloudinary == null) {
+            Map<String, String> config = new HashMap<>();
+            config.put("cloud_name", BuildConfig.CLOUDINARY_CLOUD_NAME);
+            config.put("api_key", BuildConfig.CLOUDINARY_API_KEY);
+            config.put("api_secret", BuildConfig.CLOUDINARY_API_SECRET);
+            cloudinary = new Cloudinary(config);
+        }
+        return cloudinary;
+    }
+}

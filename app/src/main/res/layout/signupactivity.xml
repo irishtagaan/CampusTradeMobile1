@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Your Account"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Full Name -->
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Year Level -->
+        <EditText
+            android:id="@+id/etYearLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Year Level"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Section -->
+        <EditText
+            android:id="@+id/etSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Section"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- School ID -->
+        <EditText
+            android:id="@+id/etSchoolId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="School ID"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email (use your BISU email)"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Enter OTP -->
+        <EditText
+            android:id="@+id/etOtp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter OTP"
+            android:inputType="number"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Address -->
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Address"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:background="@drawable/rounded_edittext_orange"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Join Now Button -->
+        <Button
+            android:id="@+id/btnJoinNow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Join Now"
+            android:backgroundTint="#00897B"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Back to Login Button -->
+        <Button
+            android:id="@+id/btnBackToLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Login"
+            android:backgroundTint="#4DB6AC"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>
